@@ -151,6 +151,52 @@
       \endverb
       \keyw{rr}
     \endentry
+    \entry{crabtree-hadah-hassell-holbein-coaches}{unpublished}{}{}
+      \name{author}{4}{}{%
+        {{hash=74743b22c25104c3a9c6b0661b2cdb6a}{%
+           family={Crabtree},
+           familyi={C\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod}}}%
+        {{hash=091f3b21f21a72f28da7c6db491e1522}{%
+           family={Hadah},
+           familyi={H\bibinitperiod},
+           given={Hussain},
+           giveni={H\bibinitperiod}}}%
+        {{hash=6c04befacb05b2b6e56dab9ac65d470a}{%
+           family={Hassell},
+           familyi={H\bibinitperiod},
+           given={Hans},
+           giveni={H\bibinitperiod}}}%
+        {{hash=e41a2e4b498c4e395a18dc592164b5a2}{%
+           family={Holbein},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{5ff86c46dd4fe86e0e51b26c0a1b81ee}
+      \strng{fullhash}{3f68887c3f34cb5a99b269edac8d34f9}
+      \strng{fullhashraw}{3f68887c3f34cb5a99b269edac8d34f9}
+      \strng{bibnamehash}{3f68887c3f34cb5a99b269edac8d34f9}
+      \strng{authorbibnamehash}{3f68887c3f34cb5a99b269edac8d34f9}
+      \strng{authornamehash}{5ff86c46dd4fe86e0e51b26c0a1b81ee}
+      \strng{authorfullhash}{3f68887c3f34cb5a99b269edac8d34f9}
+      \strng{authorfullhashraw}{3f68887c3f34cb5a99b269edac8d34f9}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{No Class Bias at the Front Door: Race, Social Class, and Responsiveness in College Athletic Recruitment}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://hussainhadah.com/research/working-papers/college-coaches-audit/
+      \endverb
+      \verb{url}
+      \verb https://hussainhadah.com/research/working-papers/college-coaches-audit/
+      \endverb
+      \keyw{wp}
+    \endentry
     \entry{hadah-alan-democracy}{unpublished}{}{}
       \name{author}{2}{}{%
         {{hash=091f3b21f21a72f28da7c6db491e1522}{%
@@ -172,8 +218,8 @@
       \strng{authornamehash}{d4e93e5746a0b93c929b8f642c5fddeb}
       \strng{authorfullhash}{d4e93e5746a0b93c929b8f642c5fddeb}
       \strng{authorfullhashraw}{d4e93e5746a0b93c929b8f642c5fddeb}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labeldatesource}{nodate}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
@@ -213,8 +259,8 @@
       \strng{authornamehash}{20e2673eb20d7a2a935e220f9721dc2f}
       \strng{authorfullhash}{20e2673eb20d7a2a935e220f9721dc2f}
       \strng{authorfullhashraw}{20e2673eb20d7a2a935e220f9721dc2f}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labeldatesource}{nodate}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
@@ -245,8 +291,8 @@
       \strng{authorfullhash}{091f3b21f21a72f28da7c6db491e1522}
       \strng{authorfullhashraw}{091f3b21f21a72f28da7c6db491e1522}
       \field{extraname}{5}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{extradate}{3}
       \field{labeldatesource}{nodate}
       \field{labelnamesource}{author}
@@ -283,8 +329,8 @@
       \strng{authorfullhash}{018a479b8b53192e95fac82eaf5132d9}
       \strng{authorfullhashraw}{018a479b8b53192e95fac82eaf5132d9}
       \field{extraname}{1}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{extradate}{1}
       \field{labeldatesource}{nodate}
       \field{labelnamesource}{author}
