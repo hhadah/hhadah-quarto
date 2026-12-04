@@ -14,6 +14,7 @@ author:
     url: https://myweb.fsu.edu/hanhassell4/
     affiliation: Brigham Young University
   - name: John B. Holbein
+    url: https://johnholbein.org/
     affiliation: University of Virginia
 categories:
   - Discrimination
