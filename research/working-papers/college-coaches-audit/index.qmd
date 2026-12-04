@@ -31,15 +31,15 @@ We test whether college coaches favor affluent families at the first point of co
 
 ## Main results
 
-![Reply rate by experimental condition. Each dot is the share of sent emails in one cell of the 2&times;2 design that received a reply from a person within 30 days; bars are 95% confidence intervals. Within each name group, reply rates by class differ by less than half a percentage point, and Black-named parents were answered no less often than White-named parents.](fig1_cells.png){loading="lazy" width="1300" height="859"}
+![Reply rate by experimental condition. Each dot is the share of sent emails in one cell of the 2&times;2 design that received a reply from a person within 30 days; bars are 95% confidence intervals. Within each name group, reply rates by class differ by less than half a percentage point, and Black-named parents were answered no less often than White-named parents.](fig1_cells.png){loading="lazy" width="100%"}
 
-![Equivalence tests against substantive bounds. Each row is a bound, drawn as an interval around zero; the shaded band is our 90% confidence interval and the orange line our estimate. Navy rows mark penalties we can reject; grey rows are not ruled out. Prior-audit bounds rescale each study's response-rate ratio to our 8.2% baseline reply rate.](fig_equivalence_ladder.png){loading="lazy" width="1500" height="1200"}
+![Equivalence tests against substantive bounds. Each row is a bound, drawn as an interval around zero; the shaded band is our 90% confidence interval and the orange line our estimate. Navy rows mark penalties we can reject; grey rows are not ruled out. Prior-audit bounds rescale each study's response-rate ratio to our 8.2% baseline reply rate.](fig_equivalence_ladder.png){loading="lazy" width="100%"}
 
-![Our estimates (orange) next to prior audit experiments of education gatekeepers, in higher education (top) and K-12 schools (bottom). Diamonds are response-rate ratios with 95% confidence intervals; values below 1 mean the minority or low-SES sender received fewer replies.](fig_benchmark_higher_ed.png){loading="lazy" width="1600" height="1278"}
+![Our estimates (orange) next to prior audit experiments of education gatekeepers, in higher education (top) and K-12 schools (bottom). Diamonds are response-rate ratios with 95% confidence intervals; values below 1 mean the minority or low-SES sender received fewer replies.](fig_benchmark_higher_ed.png){loading="lazy" width="100%"}
 
-![The class signal was large. Annual earnings of full-time workers in each signature occupation (ACS 2023). Boxes span the 25th to 75th percentiles, the inner line is the median and the diamond the mean. Weighted by how often each signature was sent, workers in the high-SES occupations earn about 3.6 times as much as workers in the low-SES occupations.](fig9_occupation_income.png){loading="lazy" width="1500" height="839"}
+![The class signal was large. Annual earnings of full-time workers in each signature occupation (ACS 2023). Boxes span the 25th to 75th percentiles, the inner line is the median and the diamond the mean. Weighted by how often each signature was sent, workers in the high-SES occupations earn about 3.6 times as much as workers in the low-SES occupations.](fig9_occupation_income.png){loading="lazy" width="100%"}
 
-![Effects of the race (left) and class (right) treatments on 18 features of coaches' replies, in standard deviations of each feature among control-arm repliers. Navy: within-pair differences among matched repliers (main estimate); other colors: alternative estimators. Replies to low-SES parents look like replies to high-SES parents on nearly every feature.](fig_text_outcomes.png){loading="lazy" width="1800" height="1700"}
+![Effects of the race (left) and class (right) treatments on 18 features of coaches' replies, in standard deviations of each feature among control-arm repliers. Navy: within-pair differences among matched repliers (main estimate); other colors: alternative estimators. Replies to low-SES parents look like replies to high-SES parents on nearly every feature.](fig_text_outcomes.png){loading="lazy" width="100%"}
 
 ## Citation
 
