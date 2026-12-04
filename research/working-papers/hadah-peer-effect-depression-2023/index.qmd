@@ -47,15 +47,15 @@ This paper examines how peer mental health influences adolescents' mental well-b
 
 <!-- Figure 1: Peer effects of friends' mental health on own mental health -->
 
-![Figure 1: Peer effects of friends' mental health on own mental health, educational, and behavioral outcomes](all-in-one-I.png){loading="lazy" width="4800" height="2100"}
+![Figure 1: Peer effects of friends' mental health on own mental health, educational, and behavioral outcomes](all-in-one-I.png){loading="lazy" width="100%"}
 
-![Figure 2: Peer effects of friends' mental health on health, risky behavior, socialization, and alcohol and drug take-up](all-in-one-II.png){loading="lazy" width="4800" height="2100"}
+![Figure 2: Peer effects of friends' mental health on health, risky behavior, socialization, and alcohol and drug take-up](all-in-one-II.png){loading="lazy" width="100%"}
 
-![Figure 3: Peer effects of friends' mental health on own mental health](own-depression.png){loading="lazy" width="3000" height="1200"}
+![Figure 3: Peer effects of friends' mental health on own mental health](own-depression.png){loading="lazy" width="100%"}
 
-![Figure 4: Peer effects of friends' mental health on own grade point average](gpa.png){loading="lazy" width="3000" height="1200"}
+![Figure 4: Peer effects of friends' mental health on own grade point average](gpa.png){loading="lazy" width="100%"}
 
-![Figure 5: Peer effects of friends' mental health on the probability of skipping school for no reason](skip-school.png){loading="lazy" width="3000" height="1200"}
+![Figure 5: Peer effects of friends' mental health on the probability of skipping school for no reason](skip-school.png){loading="lazy" width="100%"}
 
 <!-- ## Citation
 

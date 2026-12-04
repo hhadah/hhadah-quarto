@@ -40,15 +40,15 @@ Suicide is often an impulsive act, and in the United States, nearly one-half of 
 
 ## Important Figures
 
-![Figure 1: State-level variation in waiting period policies](193-staggarred_sample_panel_view.png){loading="lazy" width="3000" height="1800"}
+![Figure 1: State-level variation in waiting period policies](193-staggarred_sample_panel_view.png){loading="lazy" width="100%"}
 
-![Figure 2: The causal effects of waiting periods on firearms suicides](1035-didimp-all-fire-noNY.png){loading="lazy" width="1472" height="982"}
+![Figure 2: The causal effects of waiting periods on firearms suicides](1035-didimp-all-fire-noNY.png){loading="lazy" width="100%"}
 
-![Figure 3: The causal effects of waiting periods on firearms suicides among men](1036-didimp-men-fire-noNY.png){loading="lazy" width="1472" height="982"}
+![Figure 3: The causal effects of waiting periods on firearms suicides among men](1036-didimp-men-fire-noNY.png){loading="lazy" width="100%"}
 
-![Figure 4: The causal effects of waiting periods on firearms suicides among individuals aged 55+](1037-didimp-age_55p-fire-noNY.png){loading="lazy" width="1472" height="982"}
+![Figure 4: The causal effects of waiting periods on firearms suicides among individuals aged 55+](1037-didimp-age_55p-fire-noNY.png){loading="lazy" width="100%"}
 
-![Figure 5: The causal effects of waiting periods on firearms suicides among white individuals](1038-didimp-white-fire-noNY.png){loading="lazy" width="1472" height="982"}
+![Figure 5: The causal effects of waiting periods on firearms suicides among white individuals](1038-didimp-white-fire-noNY.png){loading="lazy" width="100%"}
 
 ## Citation
 

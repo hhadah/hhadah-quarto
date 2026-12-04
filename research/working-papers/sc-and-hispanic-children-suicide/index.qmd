@@ -40,29 +40,29 @@ I estimate the causal impact of the US Secure Communities (SC) program---which g
 
 ## Important Figures
 
-![Figure 1: County-level variation in Secure Communities adoption](04-staggarred_sample_panel_view.png){loading="lazy" width="3000" height="1800"}
+![Figure 1: County-level variation in Secure Communities adoption](04-staggarred_sample_panel_view.png){loading="lazy" width="100%"}
 
-![Figure 2: Suicides by age group](01-adult-age-bands.png){loading="lazy" width="3600" height="1200"}
+![Figure 2: Suicides by age group](01-adult-age-bands.png){loading="lazy" width="100%"}
 
-![Figure 3: Triple difference estimate for Hispanic versus White suicide rates among adults aged 34 and older](ddd_rate_over34_event_pre5.png){loading="lazy" width="1200" height="800"}
+![Figure 3: Triple difference estimate for Hispanic versus White suicide rates among adults aged 34 and older](ddd_rate_over34_event_pre5.png){loading="lazy" width="100%"}
 
-![Figure 4: Triple difference estimate for Hispanic versus White suicide rates among adults aged 25–34](ddd_rate_25to34_event_pre5.png){loading="lazy" width="1200" height="800"}
+![Figure 4: Triple difference estimate for Hispanic versus White suicide rates among adults aged 25–34](ddd_rate_25to34_event_pre5.png){loading="lazy" width="100%"}
 
-![Figure 5: Triple difference estimate for Hispanic versus White suicide rates among adults aged 35–44](ddd_rate_35to44_event_pre5.png){loading="lazy" width="1200" height="800"}
+![Figure 5: Triple difference estimate for Hispanic versus White suicide rates among adults aged 35–44](ddd_rate_35to44_event_pre5.png){loading="lazy" width="100%"}
 
-![Figure 6: Triple difference estimate for Hispanic versus White suicide rates among adults aged 45 and older](ddd_rate_45plus_event_pre5.png){loading="lazy" width="1200" height="800"}
+![Figure 6: Triple difference estimate for Hispanic versus White suicide rates among adults aged 45 and older](ddd_rate_45plus_event_pre5.png){loading="lazy" width="100%"}
 
-![Figure 7: Triple difference estimate for Hispanic versus White suicide rates among adults aged 25 and older](ddd_rate_25plus_event_pre5.png){loading="lazy" width="1200" height="800"}
+![Figure 7: Triple difference estimate for Hispanic versus White suicide rates among adults aged 25 and older](ddd_rate_25plus_event_pre5.png){loading="lazy" width="100%"}
 
-![Figure 8: Triple difference estimate for Hispanic versus White suicide rates among all adults](ddd_rate_total_event_pre5.png){loading="lazy" width="1200" height="800"}
+![Figure 8: Triple difference estimate for Hispanic versus White suicide rates among all adults](ddd_rate_total_event_pre5.png){loading="lazy" width="100%"}
 
 
-![Figure 9: Triple difference estimate with sanctuary heterogeneity for adults aged 34 and older](sanc_het_rate_pre5_rate_over34_event.png){loading="lazy" width="1200" height="800"}
+![Figure 9: Triple difference estimate with sanctuary heterogeneity for adults aged 34 and older](sanc_het_rate_pre5_rate_over34_event.png){loading="lazy" width="100%"}
 
-![Figure 10: Triple difference estimate with sanctuary heterogeneity for adults aged 25–34](sanc_het_rate_pre5_rate_25to34_event.png){loading="lazy" width="1200" height="800"}
+![Figure 10: Triple difference estimate with sanctuary heterogeneity for adults aged 25–34](sanc_het_rate_pre5_rate_25to34_event.png){loading="lazy" width="100%"}
 
-![Figure 11: Triple difference estimate with sanctuary heterogeneity for adults aged 35–44](sanc_het_rate_pre5_rate_35to44_event.png){loading="lazy" width="1200" height="800"}
+![Figure 11: Triple difference estimate with sanctuary heterogeneity for adults aged 35–44](sanc_het_rate_pre5_rate_35to44_event.png){loading="lazy" width="100%"}
 
-![Figure 12: Triple difference estimate with sanctuary heterogeneity for adults aged 45 and older](sanc_het_rate_pre5_rate_45plus_event.png){loading="lazy" width="1200" height="800"}
+![Figure 12: Triple difference estimate with sanctuary heterogeneity for adults aged 45 and older](sanc_het_rate_pre5_rate_45plus_event.png){loading="lazy" width="100%"}
 
-![Figure 13: Triple difference estimate with sanctuary heterogeneity for adults aged 25 and older](sanc_het_rate_pre5_rate_25plus_event.png){loading="lazy" width="1200" height="800"}
+![Figure 13: Triple difference estimate with sanctuary heterogeneity for adults aged 25 and older](sanc_het_rate_pre5_rate_25plus_event.png){loading="lazy" width="100%"}

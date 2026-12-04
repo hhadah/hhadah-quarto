@@ -41,17 +41,17 @@ Ethnic identity is typically treated as an immutable demographic attribute in mo
 
 The samples in the figures below include first-, second-, and third-generation Hispanic children that are racially White, ages 17 and below who live in intact families. First-generation Hispanic immigrants are children that were born in a Spanish-speaking country. Native-born second-generation Hispanic immigrants are children with at least one parent born in a Spanish-speaking country. Native-born third-generation Hispanic immigrants are children with native-born parents and at least one grandparent born in a Spanish-speaking country. 
 
-![Overall decline in Hispanic self-identification following Secure Communities adoption](plot06-all-hisp-hispan.png){loading="lazy" width="1206" height="804"}
+![Overall decline in Hispanic self-identification following Secure Communities adoption](plot06-all-hisp-hispan.png){loading="lazy" width="100%"}
 
-![First-generation Hispanic children](plot01-firstgen-hispan.png){loading="lazy" width="1206" height="804"}
+![First-generation Hispanic children](plot01-firstgen-hispan.png){loading="lazy" width="100%"}
 
-![Second-generation Hispanic children](plot02-secondgen-hispan.png){loading="lazy" width="1206" height="804"}
+![Second-generation Hispanic children](plot02-secondgen-hispan.png){loading="lazy" width="100%"}
 
-![Third-generation Hispanic children](plot03-thirdgen-hispan.png){loading="lazy" width="1206" height="804"}
+![Third-generation Hispanic children](plot03-thirdgen-hispan.png){loading="lazy" width="100%"}
 
-![Attrition by parental education among all generations of Hispanic immigrant children](plot22-hetby_paredu__all.png){loading="lazy" width="1200" height="800"}
+![Attrition by parental education among all generations of Hispanic immigrant children](plot22-hetby_paredu__all.png){loading="lazy" width="100%"}
 
-![Comparison across sanctuary and non-sanctuary jurisdictions among all generations of Hispanic immigrant children](plot27-hetby_sanctuary__all.png){loading="lazy" width="1200" height="800"}
+![Comparison across sanctuary and non-sanctuary jurisdictions among all generations of Hispanic immigrant children](plot27-hetby_sanctuary__all.png){loading="lazy" width="100%"}
 
 ## Citation
 
