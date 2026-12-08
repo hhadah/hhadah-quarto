@@ -5,7 +5,7 @@ listing-summary: false
 author:
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
-    affiliation: Northwestern University
+    affiliation: IZA Institute of Labor Economics
   - name: Patrick Button
     affiliation: Tulane University
   - name: Douglas Harris

@@ -1,6 +1,6 @@
 ---
 title: "Hussain Hadah"
-description-meta: "Labor, health, and education economist at Northwestern University's RISEI Lab."
+description-meta: "Labor, health, and education economist and research affiliate at IZA and Tulane University's Murphy Institute."
 image: /img/social-card.jpg
 image-alt: "Hussain Hadah, labor, health, and education economist"
 toc: false
@@ -39,7 +39,7 @@ format:
 
 I use causal inference methods, field experiments, and administrative data to study discrimination, ethnic identity, immigration, mental health, education, and labor markets.
 
-I am also a research affiliate at the [IZA Institute of Labor Economics](https://www.iza.org/person/34828/hussain-hadah) and Tulane University's [Murphy Institute](https://murphy.tulane.edu/). Before joining Northwestern, I was a postdoctoral fellow at Tulane from 2023 to 2026. I earned my PhD in Economics from the University of Houston in 2023.
+I am a research affiliate at the [IZA Institute of Labor Economics](https://www.iza.org/person/34828/hussain-hadah) and Tulane University's [Murphy Institute](https://murphy.tulane.edu/). Previously, I was a lead research economist at Northwestern University's RISEI Lab and a postdoctoral fellow at Tulane from 2023 to 2026. I earned my PhD in Economics from the University of Houston in 2023.
 ::::
 
 

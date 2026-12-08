@@ -6,7 +6,7 @@ author:
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
     orcid: 0000-0002-8705-6386
-    affiliation: Northwestern University
+    affiliation: IZA Institute of Labor Economics
   - name: Augustine Denteh
     orcid: 0000-0003-0965-015X
     affiliation: Davidson College

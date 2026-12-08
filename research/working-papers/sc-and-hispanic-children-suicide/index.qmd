@@ -6,7 +6,7 @@ author:
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
     orcid: 0000-0002-8705-6386
-    affiliation: Northwestern University
+    affiliation: IZA Institute of Labor Economics
 categories:
   - Health
   - Identity and Immigration

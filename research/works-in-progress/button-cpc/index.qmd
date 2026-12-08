@@ -9,7 +9,7 @@ author:
     affiliation: Tulane University
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
-    affiliation: Northwestern University
+    affiliation: IZA Institute of Labor Economics
   - name: Julie Hernandez
     affiliation: Tulane University
   - name: Mirya Holman

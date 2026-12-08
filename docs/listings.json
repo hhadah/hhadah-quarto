@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/research/index.html",
+    "listing": "/index.html",
     "items": [
       "/research/articles/hadah-lastnames-2022/index.html",
       "/research/articles/hadah-jmp-2022/index.html",
@@ -19,7 +19,7 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/research/index.html",
     "items": [
       "/research/articles/hadah-lastnames-2022/index.html",
       "/research/articles/hadah-jmp-2022/index.html",

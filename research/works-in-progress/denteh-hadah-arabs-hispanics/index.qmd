@@ -6,7 +6,7 @@ author:
   - name: Augustine Denteh
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
-    affiliation: Northwestern University
+    affiliation: IZA Institute of Labor Economics
 categories:
   - Identity and Immigration
 pub-info:

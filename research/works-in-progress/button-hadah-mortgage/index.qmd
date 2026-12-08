@@ -7,7 +7,7 @@ author:
     affiliation: Tulane University
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
-    affiliation: Northwestern University
+    affiliation: IZA Institute of Labor Economics
   - name: Javiera Selman
   - name: Bariş Alan&ast;
   - name: Cathy Balfe&ast;

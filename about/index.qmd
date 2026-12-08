@@ -5,7 +5,7 @@ title-block-banner: true
 page-layout: full
 ---
 
-I am a labor, health, and education economist and a lead research economist at the [Research and Innovation for Social and Economic Inclusion Lab](https://riseilab.org/) at Northwestern University. I am also a research affiliate at the [IZA Institute of Labor Economics](https://www.iza.org/person/34828/hussain-hadah) and Tulane University's [Murphy Institute](https://murphy.tulane.edu/).
+I am a labor, health, and education economist and a research affiliate at the [IZA Institute of Labor Economics](https://www.iza.org/person/34828/hussain-hadah) and Tulane University's [Murphy Institute](https://murphy.tulane.edu/).
 
 ## Discrimination and identity
 
