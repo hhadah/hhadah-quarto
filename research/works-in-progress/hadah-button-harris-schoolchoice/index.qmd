@@ -5,7 +5,9 @@ listing-summary: false
 author:
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
-    affiliation: IZA Institute of Labor Economics
+    affiliations:
+      - name: IZA Institute of Labor Economics
+      - name: The Murphy Institute, Tulane University
   - name: Patrick Button
     affiliation: Tulane University
   - name: Douglas Harris

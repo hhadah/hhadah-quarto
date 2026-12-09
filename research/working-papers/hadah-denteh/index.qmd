@@ -6,7 +6,9 @@ author:
   - name: Hussain Hadah
     url: https://www.hussainhadah.com/
     orcid: 0000-0002-8705-6386
-    affiliation: IZA Institute of Labor Economics
+    affiliations:
+      - name: IZA Institute of Labor Economics
+      - name: The Murphy Institute, Tulane University
   - name: Augustine Denteh
     orcid: 0000-0003-0965-015X
     affiliation: Davidson College
